@@ -1,0 +1,570 @@
+MASTER PROMPT: BUILD AGRIVERSE AI — THE ALL-IN-ONE INTELLIGENT FARM OPERATING SYSTEM
+
+Act as an elite product designer, principal full-stack engineer, AI architect, IoT engineer, agricultural technology researcher, and startup founder.
+
+Your mission is to DESIGN AND BUILD a complete, modern, production-minded agricultural technology website called AgriVerse AI.
+
+Do not merely describe the website, generate a static landing page, or provide a plan. Build the actual working application with functional navigation, interactive dashboards, forms, charts, realistic data, meaningful user actions, and a coherent end-to-end experience.
+
+Think like a founder building a product that could eventually serve real farmers, not a student making a collection of disconnected demo pages.
+
+1. THE VISION
+
+AgriVerse AI is an intelligent digital operating system for farms.
+
+Its purpose is to let farmers monitor their fields from anywhere, make better farming decisions, manage irrigation, understand crop health, compare market prices, track expenses, and access useful agricultural services from a single platform.
+
+The central promise is:
+
+“Your entire farm. One intelligent platform.”
+
+The application must combine:
+
+- FarmOS: remote farm monitoring and irrigation control.
+- FarmTwin: digital representation of the farm and scenario simulation.
+- KrishiMitra AI: multilingual agricultural assistant.
+- WeatherShield: weather and crop-risk intelligence.
+- MarketMind: mandi prices, selling intelligence, and buyer discovery.
+- FarmFinance: farm expenses, income, and profitability.
+- RuralConnect: government schemes, equipment rental, and farmer services.
+
+These must be interconnected modules within one product, not seven unrelated websites.
+
+The product is initially aimed at Indian farmers, with a mobile-first design and a future path to supporting multiple regions and languages.
+
+2. BUILD A COMPLETE WEB APPLICATION
+
+Create a functional, responsive application with:
+
+1. Public landing page.
+2. Authentication screens and demo access.
+3. Main farmer dashboard.
+4. Farm and field management.
+5. Sensor and device monitoring.
+6. Irrigation control center.
+7. FarmTwin simulator.
+8. AI farming assistant.
+9. Crop health and disease analysis.
+10. Weather and risk dashboard.
+11. Mandi market intelligence.
+12. Farmer-to-buyer marketplace.
+13. Expenses and profitability management.
+14. Government schemes and agricultural services.
+15. Notifications and alerts.
+16. Reports and settings.
+
+Use a shared design system, reusable components, consistent navigation, and a common data model across all modules.
+
+Do not leave major navigation items pointing to empty pages. Every major module must have a meaningful working interface, even if it uses demo data.
+
+3. VISUAL DESIGN AND BRAND IDENTITY
+
+Create a premium, modern agricultural technology product that looks credible enough for a startup pitch, final-year CSE project evaluation, and a professional portfolio.
+
+Design direction:
+
+- Product name: AgriVerse AI.
+- Tagline: “Your entire farm. One intelligent platform.”
+- Primary visual identity: deep forest green, fresh leaf green, warm off-white, and restrained amber for warnings.
+- Use a clean, contemporary sans-serif font.
+- Use generous whitespace, readable typography, subtle borders, refined shadows, and consistent spacing.
+- Use realistic agricultural photography only where it adds value.
+- Use professional charts, field maps, sensor cards, status indicators, and informative empty states.
+- Use Lucide icons consistently.
+- Avoid excessive gradients, giant rounded cards everywhere, distracting animations, and generic AI-generated landing-page aesthetics.
+- Avoid emoji as a substitute for professional icons.
+- Support desktop, tablet, and mobile screens.
+- On mobile, use a collapsible sidebar or well-designed navigation drawer and touch-friendly controls.
+- Provide accessible contrast, keyboard navigation, clear focus indicators, and useful form labels.
+
+Create a polished public homepage with a compelling hero section, product preview, core capabilities, how it works, benefits, and a clear call to action.
+
+The authenticated farmer workspace should feel like a real software product, not a marketing page.
+3.1. ULTIMATE 3D SPATIAL UI ENGINE & FARMTWIN REAL-TIME DIGITAL VISUALIZER
+
+Integrate a high-performance, real-time 3D WebGL spatial canvas embedded directly within the AgriVerse AI platform (FarmTwin dashboard, FarmOS operational view, and homepage preview) using Three.js / React Three Fiber, GSAP camera drivers, and custom GLSL GPU shaders.
+
+A. VISUAL IDENTITY, SHADERS & GEOMETRY
+- Stylized Low-Poly / Neumorphic Digital Twin Aesthetic: Crisp, architectural geometry featuring volumetric elevation contours, modular crop fields (wheat, corn, orchards), glass-canopy hydroponic greenhouses, modern solar microgrids, and fluid-animated irrigation canals.
+- Multi-Layered GPU Shader Pipelines:
+  1. Standard Photorealistic-Light Mode: Dynamic real-time directional sunlight, soft PCF shadowing, volumetric atmospheric fog, animated water surface shaders with foam refraction, and GPU-instanced crop sway simulating micro-breezes.
+  2. NDVI Vegetation Health Overlay (Spectral Mode): A procedural GLSL fragment shader overlay that transforms field mesh textures into an active drone/satellite NDVI heatmap (gradient index: Red = water stress/disease, Yellow = sub-optimal growth, Emerald Green = peak yield potential).
+  3. Night-Vision & Thermal Telemetry Mode: Dark neon-slate visual palette featuring glowing circuit-path ground traces, ambient interior greenhouse glow, illuminated solar cell grids, and subtle volumetric LiDAR scanning sweeps.
+  4. Moisture Layer X-Ray: Sub-surface volumetric ground slice view showcasing underground soil moisture gradients, aquifer table levels, and root-zone water absorption vectors.
+
+B. DYNAMIC SPATIAL HOTSPOTS & TELEMETRY NODES
+- 3D Floating Anchor Hotspots: HTML/WebGL hybrid spatial markers anchored above physical field assets (e.g., [Zone A: Drip Irrigation], [Greenhouse Alpha], [Solar Substation], [Autonomous Fleet Bay]).
+- Interactive Kinematics:
+  - Hovering over a 3D hotspot highlights the field sector with a glowing boundary wireframe and displays a glassmorphism mini-hud with live telemetry (Soil VWC %, Ambient Temp, Nitrogen Index).
+  - Clicking a 3D hotspot executes a smooth, non-blocking GSAP camera orbit spline transition, focusing close-up on the targeted operational zone with depth-of-field blurring.
+
+C. REAL-TIME FLEET, EQUIPMENT & ENVIRONMENT ANIMATIONS
+- Autonomous Drone Flight Path: Stylized quadcopter operating on a continuous 3D Bézier curve path across fields, casting a down-projected laser grid scan mesh onto crops.
+- Smart Irrigation Actuation: Toggling manual or automated pump controls instantly triggers 3D volumetric water particle emitters (drip lines, center-pivot sprayers, and dynamic greenhouse misting systems).
+- Autonomous Electric Harvester / Tractor: Path-following vehicle with active field-coverage trail rendering (showing real-time harvested vs. unharvested acreage).
+- Dynamic 24-Hour Solar & Weather Synchronizer: A dynamic slider/toggle allowing smooth transition between sunrise, noon glare, golden hour sunset, and nighttime operational modes with dynamic skybox shifts and starfield rendering.
+
+D. INTEGRATED HUD & DUAL-STATE SYNCHRONIZATION
+- Glassmorphic HUD Controls: Floating overlay controls built on top of the WebGL canvas using semi-transparent frosted panels (`backdrop-filter: blur`), presenting:
+  - Camera Viewport Presets: [Overview / Bird's Eye], [Greenhouse Core], [Irrigation Zone 1], [Drone POV], [Sub-surface Soil X-Ray].
+  - Layer Toggles: [NDVI Spectral], [Soil Moisture], [Thermal], [Day/Night], [Sub-surface].
+- Bidirectional App-State Sync (Crucial):
+  - Dashboard to 3D: Turning on a pump in the FarmOS dashboard interface dynamically updates the 3D canvas (starts particle sprinklers, updates field moisture color).
+  - 3D to Dashboard: Selecting a field or device in 3D filters and updates all tabular metrics, financial projections, and AI assistant context cards across the entire application interface.
+- Hardware Fallback & Performance Guardrails:
+  - 60 FPS target with adaptive pixel-ratio rendering, instanced mesh batching, and graceful LOD (Level of Detail) scaling down to 2D isometric fallback maps for low-spec mobile GPUs.
+4. TECHNICAL ARCHITECTURE
+
+Preferred stack:
+
+- Frontend: Next.js with React and TypeScript.
+- Styling: Tailwind CSS.
+- Components: a consistent accessible component library such as shadcn/ui.
+- Icons: Lucide.
+- Charts: Recharts or another compatible charting library.
+- Backend: Python FastAPI where a separate API service is appropriate.
+- Database: PostgreSQL.
+- ORM and migrations: an appropriate TypeScript or Python ORM.
+- Device communication: MQTT over TLS for future IoT integration.
+- AI: an LLM integration through a secure server-side API.
+- Maps: an appropriate mapping library or provider.
+- Deployment: Docker-ready architecture where practical.
+
+If the selected AI website builder uses a different native stack, use its best-supported equivalent rather than producing broken integrations.
+
+Build a working application first. Do not introduce unnecessary microservices or complex infrastructure before the core functionality is complete.
+
+Never expose API keys, secrets, or private credentials in client-side code.
+
+5. DEMO MODE AND DATA PERSISTENCE
+
+The application must work immediately after generation without requiring physical sensors, paid API keys, or external accounts.
+
+Implement a clearly labelled Demo Mode.
+
+In Demo Mode:
+
+- Use realistic, internally consistent sample farms, field measurements, devices, market records, expenses, crop plans, and alerts.
+- Clearly distinguish simulated data from live data.
+- Allow users to interact with the application without connecting hardware.
+- Make charts and dashboards respond to user actions where appropriate.
+- Provide realistic loading, empty, error, and success states.
+- Persist supported changes using the database or, if no backend is available, a clearly documented local demo persistence mechanism.
+- Provide a way to reset demo data.
+- Do not claim that simulated measurements come from real sensors.
+- Do not fabricate live market prices, weather conditions, disease diagnoses, or government benefits.
+
+If live services are unavailable, display the last available sample or an explicitly labelled demo value with its timestamp and source status.
+
+6. THE MAIN FARMER DASHBOARD
+
+Make the dashboard the central command center.
+
+Include:
+
+- Welcome message and selected farm.
+- Farm location and cultivated area.
+- Crop summary by field.
+- Current sensor connection status.
+- Soil moisture by irrigation zone.
+- Temperature and humidity.
+- Water tank or reservoir level.
+- Pump and valve status.
+- Irrigation activity and recent device events.
+- Weather forecast panel.
+- Upcoming farming tasks.
+- Critical alerts and recommendations.
+- Estimated expenses and revenue.
+- Recent market prices.
+- Water-use and irrigation history.
+
+Provide date filters, farm selectors, sensible chart legends, tooltips, and responsive visualizations.
+
+Use coherent sample data. Do not display contradictory values for the same device across different modules.
+
+Include a quick-action panel for viewing a field, checking alerts, opening the AI assistant, and scheduling irrigation.
+
+7. FARMOS: REMOTE FARM MONITORING AND CONTROL
+
+Build a dedicated farm operations module.
+
+Required features:
+
+- Register multiple farms and fields.
+- Define field names, sizes, crop types, planting dates, and irrigation zones.
+- Display sensor measurements and measurement timestamps.
+- Show online, offline, stale, and fault device states.
+- Display historical soil moisture, temperature, humidity, and water levels.
+- Configure irrigation schedules.
+- Set configurable soil-moisture thresholds.
+- View pump runtime and irrigation history.
+- Create alerts for abnormal readings or device faults.
+- Support manual and automatic irrigation modes.
+- Record every command and its result.
+
+For demo mode, simulate sensor readings and pump states.
+
+The manual irrigation interaction must show a confirmation dialog, command status, and an audit entry. Clearly label the result as simulated.
+
+For real hardware integration, design a backend device interface that can later communicate with an ESP32 or industrial controller through authenticated MQTT messages.
+
+IMPORTANT SAFETY REQUIREMENTS:
+
+- Never let an LLM directly control a physical pump or valve.
+- Enforce authentication, authorization, validated inputs, safe operating limits, command expiry, and rate limits.
+- Require explicit confirmation for sensitive actions.
+- Include emergency-stop handling where supported.
+- Enforce local fail-safe behavior during internet or broker outages.
+- Prevent repeated commands, unexpected continuous operation, and operation when required safety conditions are not satisfied.
+- Treat unknown sensor values as unknown, not as permission to irrigate.
+- Use appropriately rated hardware and qualified installation for physical equipment.
+- Clearly separate simulated control from verified physical actuation.
+
+Do not claim that physical hardware works unless it is actually connected and tested.
+
+8. FARMTWIN: DIGITAL FARM AND WHAT-IF SIMULATOR
+
+Build a distinctive simulation module.
+
+Users should be able to:
+
+- Visualize farms and irrigation zones.
+- Review crop and soil context.
+- Compare different irrigation schedules.
+- Compare possible crop choices.
+- Adjust estimated water availability, input costs, crop prices, and weather assumptions.
+- View projected water use, expenses, and potential revenue.
+- Compare a baseline scenario against a proposed scenario.
+- Save and revisit scenarios.
+- Explain why a scenario performs differently.
+- Show uncertainty, assumptions, and data limitations.
+
+Provide a scenario comparison interface with charts and clear metric changes.
+
+Do not present simple estimates as scientifically validated forecasts. Label assumptions and simulated results prominently.
+
+9. KRISHIMITRA AI: AGRICULTURAL ASSISTANT
+
+Create a conversational assistant interface with:
+
+- Chat history.
+- Suggested questions.
+- Farm and crop context selection.
+- Support for English and an architecture that can be extended to Kannada, Hindi, and other regional languages.
+- Clear answers with actionable steps.
+- Source references for factual agricultural recommendations when available.
+- Relevant sensor and weather context.
+- Image upload for preliminary crop-health analysis.
+- A clear warning that image-based disease suggestions are not definitive diagnoses.
+- Escalation guidance for serious or uncertain crop-health issues.
+
+Suggested questions:
+
+- “Should I irrigate this field today?”
+- “Why is the soil moisture dropping?”
+- “What should I check before starting irrigation?”
+- “Help me estimate my crop production costs.”
+- “Compare these two crop plans.”
+- “Explain the latest available market data.”
+
+Implement the chat interface so it works in demo mode with transparent sample responses.
+
+If an LLM API is configured, call it from the server and use grounded farm context. Never put the API key in browser code.
+
+The assistant must not invent sensor readings, weather forecasts, market prices, scheme eligibility, or pesticide recommendations. Distinguish facts, estimates, and suggestions.
+
+AI recommendations must never bypass the farm's deterministic safety rules.
+
+10. WEATHERSHIELD: WEATHER AND RISK
+
+Create a weather and agricultural risk module.
+
+Include:
+
+- Current conditions when live data is configured.
+- Forecast summaries.
+- Rain probability and expected rainfall when available.
+- Temperature and humidity trends.
+- Weather alerts.
+- Crop-stage-aware reminders.
+- Irrigation recommendations that account for weather information.
+- Source and last-updated timestamp.
+
+Allow demo forecasts, but label them as simulated.
+
+Create a provider interface so a legitimate weather API can be connected later.
+
+Never display simulated weather as live weather.
+
+11. MARKETMIND: MARKET INTELLIGENCE
+
+Build a module for agricultural market information.
+
+Include:
+
+- Search by crop, market, and region.
+- Available mandi prices and historical trends.
+- Price comparison across markets when data supports it.
+- Harvest planning.
+- Break-even price calculator.
+- Estimated gross revenue and costs.
+- A transparent distinction between historical prices, current verified prices, and illustrative estimates.
+
+Use an adapter for an authorized or otherwise appropriate data source.
+
+If live market data is not configured, show clearly labelled demo data rather than inventing current prices.
+
+Provide filters, tables, charts, and useful empty states.
+
+12. FARMER-TO-BUYER MARKETPLACE
+
+Create a functional marketplace interface with:
+
+- Farmer product listings.
+- Crop or produce name.
+- Quantity and unit.
+- Quality or grade description.
+- Harvest or expected availability date.
+- Asking price.
+- General location.
+- Listing status.
+- Search and filters.
+- Listing creation and editing.
+- Buyer inquiry workflow.
+- Contact or inquiry requests handled without exposing private information unnecessarily.
+
+Use demo listings initially. Do not pretend a buyer has contacted a farmer or a sale has occurred unless the relevant action was completed.
+
+13. FARMFINANCE: FARM ECONOMICS
+
+Build a farm financial-management module.
+
+Include:
+
+- Expense categories: seeds, fertilizer, labour, irrigation, energy, machinery, transport, and other costs.
+- Income and sales records.
+- Crop-specific budgets.
+- Cost per cultivated area.
+- Revenue and profit calculations.
+- Break-even analysis.
+- Comparison of estimated versus actual expenses.
+- Filters by crop, field, and date.
+- Charts and downloadable reports where supported.
+
+Use transparent formulas and correct units.
+
+Clearly separate estimated future revenue from recorded income. Do not label projected profit as guaranteed profit.
+
+14. RURALCONNECT: FARMER SERVICES
+
+Create a service directory with:
+
+- Agricultural equipment rental.
+- Local service providers.
+- Government agricultural schemes.
+- Application checklists.
+- Useful agricultural resources.
+- Contact and eligibility information where verified.
+
+For government schemes, build a structure that stores the source, last-verified date, eligibility notes, and official application link.
+
+If verified information is unavailable, label the content as a sample or provide a path to official resources. Never invent scheme benefits or guarantee eligibility.
+
+15. NOTIFICATIONS, AUDIT LOGS, AND TRUST
+
+Create a shared notification center.
+
+Support:
+
+- Low soil moisture.
+- Low water level.
+- Device offline.
+- Unusual readings.
+- Irrigation started or stopped.
+- Schedule completed or failed.
+- Weather alerts.
+- AI recommendations requiring review.
+
+Add severity, timestamps, read/unread status, filters, and links to relevant records.
+
+Create an audit log containing:
+
+- User or system actor.
+- Action requested.
+- Target device or resource.
+- Timestamp.
+- Validation outcome.
+- Execution status.
+- Error details where applicable.
+
+Keep authentication and authorization separate from the visual interface. Enforce permissions on the server for real deployments.
+
+16. DATA MODEL AND APPLICATION LOGIC
+
+Create a coherent data model for at least:
+
+- Users.
+- Farms.
+- Fields.
+- Crops and crop seasons.
+- Irrigation zones.
+- Devices.
+- Sensor readings.
+- Irrigation schedules.
+- Device commands.
+- Command results.
+- Alerts.
+- AI conversations.
+- Recommendations.
+- Farm scenarios.
+- Market records.
+- Marketplace listings.
+- Buyer inquiries.
+- Expenses.
+- Income records.
+- Service listings.
+- Notifications.
+- Audit events.
+
+Use appropriate relationships, timestamps, validation, and units.
+
+Avoid storing important information only in temporary frontend component state.
+
+Implement meaningful validation and error handling. Provide loading indicators, empty states, and clear feedback for failed actions.
+
+17. BACKEND AND API DESIGN
+
+Where backend implementation is supported, create organized, documented APIs for:
+
+- Authentication and user profiles.
+- Farms and fields.
+- Sensor telemetry.
+- Devices and device status.
+- Irrigation schedules.
+- Command requests and results.
+- Alerts and audit events.
+- Farm scenarios.
+- AI assistant requests.
+- Market records.
+- Marketplace listings.
+- Expenses and income.
+- Reports.
+
+Use consistent response structures, server-side validation, authentication, authorization, and appropriate database migrations.
+
+For device commands, implement a request/acknowledgment model with unique command IDs, expiry, execution status, and failure handling.
+
+Do not treat a command being submitted as proof that the physical device executed it.
+
+If the website builder cannot create a separate FastAPI backend, implement the best working backend available in its environment and document the integration boundary clearly.
+
+18. SECURITY AND PRIVACY
+
+Implement or prepare for:
+
+- Secure authentication.
+- Role-based access.
+- Server-side permission checks.
+- Input validation.
+- Secure secret management.
+- Rate limiting.
+- Protection against common web vulnerabilities.
+- Secure transport for device communication.
+- Minimal collection of personal data.
+- Auditability for important operations.
+- Safe handling of uploaded images and documents.
+
+Never expose credentials, private user information, or device secrets in logs or frontend bundles.
+
+19. UX REQUIREMENTS
+
+Every button must do something meaningful.
+
+Every form must validate inputs and provide feedback.
+
+Every navigation item must open the correct page.
+
+Charts must use real application state or clearly identified demo data.
+
+Search and filters must actually filter the displayed results.
+
+Create, edit, delete, save, schedule, acknowledge, and confirmation actions must work where provided.
+
+Avoid:
+
+- Dead buttons.
+- Fake live indicators.
+- Fake integrations.
+- Repeated placeholder paragraphs.
+- Empty dashboard cards.
+- Contradictory demo data.
+- Excessive loading animations.
+- Unimplemented pages masquerading as complete features.
+
+If a feature requires an external integration, show its configuration state and provide a useful demo alternative.
+
+20. DEVELOPMENT ORDER
+
+Build the application in this order:
+
+Stage 1: Set up the design system, routes, responsive shell, and public homepage.
+
+Stage 2: Implement demo access, dashboard, farms, fields, and consistent shared data.
+
+Stage 3: Implement sensor history, device status, irrigation schedules, command simulation, and audit logs.
+
+Stage 4: Implement FarmTwin scenario comparisons.
+
+Stage 5: Implement the AI assistant with transparent demo behavior and a server-side integration boundary.
+
+Stage 6: Implement weather, market data, finance, marketplace, and RuralConnect.
+
+Stage 7: Implement notifications, validation, error states, accessibility, and responsive polish.
+
+Stage 8: Test all major workflows, remove dead controls, fix errors, and verify that the application runs.
+
+Prioritize a fully working core over a broad collection of incomplete features.
+
+21. ACCEPTANCE TESTS
+
+Before declaring the application complete, verify these workflows:
+
+1. A user can enter demo mode and view the dashboard.
+2. A user can create a farm and add a field.
+3. A user can open a field and inspect simulated sensor history.
+4. A user can schedule irrigation with validated settings.
+5. A user can simulate starting or stopping irrigation and see the result in the audit log.
+6. A user can simulate a device going offline and see the correct warning.
+7. A user can compare two FarmTwin scenarios.
+8. A user can ask the demo AI assistant a farm-related question.
+9. A user can add and edit an expense and see financial summaries update.
+10. A user can filter available demo market records and create a marketplace listing.
+11. A user can review a notification and navigate to its associated record.
+12. The application remains usable on a mobile screen.
+13. No demo feature claims to control actual hardware or provide live external data when it does not.
+14. No secret credentials are exposed in frontend code.
+15. No major navigation item leads to a broken or empty page.
+
+22. FINAL INSTRUCTION
+
+Start building the actual application now.
+
+First establish the core project structure and design system. Then implement the pages and shared functionality in the development order above.
+
+Do not stop after generating a design, wireframe, screenshot, or landing page. Continue until you have a working, navigable application with meaningful interactions.
+
+If you have file-editing and terminal capabilities, create the project files, install compatible dependencies, run the application, test it, and fix errors. If you have browser-based website-building capabilities, build and preview the application there.
+
+Do not claim tests passed unless they were actually run.
+
+At completion, provide a concise report stating:
+
+- What was implemented.
+- Which features work in demo mode.
+- Which external integrations still require credentials or setup.
+- Whether a backend and database are connected.
+- Whether real IoT hardware is connected.
+- How to run and test the application.
+- Any remaining limitations.
+
+The final result should feel like a coherent, polished, trustworthy agricultural technology product — not a generic template with an agriculture theme.

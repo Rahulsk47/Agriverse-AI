@@ -1,0 +1,6 @@
+{
+  "name": "AgriVerse AI",
+  "description": "Your entire farm. One intelligent platform. All-in-one digital farm operating system combining FarmOS IoT monitoring, FarmTwin 3D spatial simulation, KrishiMitra AI, WeatherShield, MarketMind, FarmFinance, and RuralConnect.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
